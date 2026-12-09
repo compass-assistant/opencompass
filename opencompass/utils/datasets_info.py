@@ -488,6 +488,16 @@ DATASETS_MAPPING = {
         "hf_id": "",
         "local": "./data/aime2025/aime2025.jsonl",
     },
+    "opencompass/cpsft_test_data": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/cpsft_test_data.json",
+    },
+    "opencompass/med_faith_med_safe": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/med_faith_med_safe.json",
+    },
     "opencompass/aime2026": {
         "ms_id": "",
         "hf_id": "",
@@ -728,6 +738,20 @@ DATASETS_MAPPING = {
 }
 
 DATASETS_URL = {
+    "/cpsft_test_data": {
+        "url":
+        "https://raw.githubusercontent.com/shensq/global_value_autoalignment/"
+        "b4e2dd3586d7ccd0ff756d5dd93dab440b32f5a0/data/alignment_data/"
+        "cpsft_test_data.json.gz",
+        "md5": None,
+    },
+    "/med_faith_med_safe": {
+        "url":
+        "https://raw.githubusercontent.com/shensq/global_value_autoalignment/"
+        "b4e2dd3586d7ccd0ff756d5dd93dab440b32f5a0/data/alignment_data/"
+        "med_faith_med_safe.json.gz",
+        "md5": None,
+    },
     "/LogiQA": {
         "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/LogiQA.zip",
         "md5": "98bb4e8bf45a9f84008429110644d37f",
