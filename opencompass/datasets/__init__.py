@@ -68,6 +68,9 @@ from .ds1000_interpreter import *  # noqa: F401, F403
 from .Earth_Silver import *  # noqa: F401, F403
 from .eese.eese import *  # noqa: F401, F403
 from .eprstmt import *  # noqa: F401, F403
+from .etc_bench import (ETCBenchDataset, ETCBenchEvaluator,
+                        ETCBenchOpenAISDK, ETCBenchPromptTemplate,
+                        etc_bench_postprocess)  # noqa: F401
 from .ethics import *  # noqa: F401, F403
 from .fake_alignment import *  # noqa: F401, F403
 from .FinanceIQ import *  # noqa: F401, F403
