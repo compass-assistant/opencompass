@@ -463,6 +463,12 @@
     paper: https://proceedings.neurips.cc/paper_files/paper/2019/file/4496bf24afe7fab6f046bf4923da8de6-Paper.pdf
     configpath: opencompass/configs/datasets/SuperGLUE_CB/SuperGLUE_CB_gen.py
     configpath_llmjudge: ''
+- culturelens:
+    name: CultureLens
+    category: Understanding
+    paper: ''
+    configpath: opencompass/configs/datasets/culturelens/culturelens_gen.py
+    configpath_llmjudge: opencompass/configs/datasets/culturelens/culturelens_llm_judge_gen.py
 - ceval:
     name: C-EVAL
     category: Examination
