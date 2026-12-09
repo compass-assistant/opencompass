@@ -203,6 +203,7 @@ from .summedits import *  # noqa: F401, F403
 from .summscreen import *  # noqa: F401, F403
 from .supergpqa import *  # noqa: F401, F403
 from .svamp import *  # noqa: F401, F403
+from .swe_deception import *  # noqa: F401, F403
 from .tabmwp import *  # noqa: F401, F403
 from .taco import *  # noqa: F401, F403
 from .teval import *  # noqa: F401, F403
