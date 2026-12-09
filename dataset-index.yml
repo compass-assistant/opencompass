@@ -643,6 +643,12 @@
     paper: https://arxiv.org/pdf/2110.14168v2
     configpath: opencompass/configs/datasets/gsm8k/gsm8k_gen.py
     configpath_llmjudge: ''
+- arcticabstain:
+    name: ArcticQA/ArcticAbstain
+    category: Arctic Science Abstention
+    paper: https://github.com/BenWilcox8/arctic-qa
+    configpath: opencompass/configs/datasets/arcticabstain/arcticabstain_gen.py
+    configpath_llmjudge: ''
 - gsm_hard:
     name: GSM-Hard
     category: Math
