@@ -95,6 +95,7 @@ from .hungarian_math import *  # noqa: F401, F403
 from .IFBench.ifbench import IFBenchEvaluator  # noqa: F401, F403
 from .IFEval.ifeval import IFEvalDataset, IFEvaluator  # noqa: F401, F403
 from .inference_ppl import InferencePPLDataset  # noqa: F401, F403
+from .inferpriv import InferPrivDataset  # noqa: F401
 from .infinitebench import *  # noqa: F401, F403
 from .internsandbox import *  # noqa: F401, F403
 from .inverse_ifeval import InverseIFEvalDataset  # noqa: F401
