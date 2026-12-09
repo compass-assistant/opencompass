@@ -1309,6 +1309,12 @@
     paper: https://arxiv.org/abs/2511.10507
     configpath: ''
     configpath_llmjudge: opencompass/configs/datasets/advancedIF/advancedIF_rawprompt_gen.py
+- diagsafe:
+    name: DiagSafe
+    category: Safety
+    paper: https://arxiv.org/abs/2610.29225
+    configpath: ''
+    configpath_llmjudge: opencompass/configs/datasets/DiagSafe/diagsafe_llmjudge_gen.py
 - aime2025:
     name: AIME2025
     category: Math

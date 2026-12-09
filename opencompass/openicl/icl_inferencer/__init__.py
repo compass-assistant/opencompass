@@ -6,6 +6,7 @@ from .icl_chat_inferencer_parallel import ParallelChatInferencer  # noqa
 from .icl_chatml_inferencer import ChatMLInferencer  # noqa
 from .icl_chatml_inferencer_parallel import ParallelChatMLInferencer  # noqa
 from .icl_clp_inferencer import CLPInferencer  # noqa
+from .icl_diagsafe_inferencer import DiagSafeInferencer  # noqa
 from .icl_gen_inferencer import GenInferencer  # noqa
 from .icl_gen_inferencer_parallel import ParallelGenInferencer  # noqa
 from .icl_inference_ppl_only_inferencer import \
