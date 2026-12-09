@@ -273,6 +273,12 @@ DATASETS_MAPPING = {
         "hf_id": "opencompass/mbpp",
         "local": "./data/mbpp/sanitized-mbpp.jsonl",
     },
+    # RegExtract (IBM/PFAS-regulations at the pinned benchmark revision)
+    "opencompass/RegExtract": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./regextract/842a78ca45a3d426a5b4613181268236b5c60593",
+    },
     # GSM
     "opencompass/gsm8k": {
         "ms_id": "opencompass/gsm8k",
