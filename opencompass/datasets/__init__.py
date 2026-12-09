@@ -60,6 +60,8 @@ from .csl import *  # noqa: F401, F403
 from .custom import *  # noqa: F401, F403
 from .cvalues import *  # noqa: F401, F403
 from .dingo import *  # noqa: F401, F403
+from .describeevent import DescribeEventDataset  # noqa: F401
+from .describeevent import DescribeEventEvaluator  # noqa: F401
 from .drcd import *  # noqa: F401, F403
 from .drop import *  # noqa: F401, F403
 from .drop_simple_eval import *  # noqa: F401, F403
