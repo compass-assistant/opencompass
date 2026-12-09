@@ -14,6 +14,7 @@ immutabledict
 importlib-metadata
 jieba
 json5
+json-repair==0.55.1
 jsonlines
 mmengine-lite==0.11.0rc3
 nltk>=3.7
