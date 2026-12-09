@@ -613,6 +613,12 @@
     paper: https://arxiv.org/pdf/2107.07498
     configpath: opencompass/configs/datasets/FewCLUE_eprstmt/FewCLUE_eprstmt_gen.py
     configpath_llmjudge: ''
+- etc_bench:
+    name: ETC-Bench
+    category: Multilingual
+    paper: https://github.com/zh-qian2004/etc-bench
+    configpath: opencompass/configs/datasets/etc_bench/etc_bench_gen.py
+    configpath_llmjudge: ''
 - flores:
     name: Flores
     category: Language
