@@ -15,6 +15,16 @@ from .arc_prize_public_evaluation import *  # noqa: F401, F403
 from .arxivrollbench import *  # noqa: F401, F403
 from .ax import *  # noqa: F401, F403
 from .babilong import *  # noqa: F401, F403
+from .banglashield import BanglaShieldChatModel  # noqa: F401
+from .banglashield import BanglaShieldClassificationEvaluator  # noqa: F401
+from .banglashield import BanglaShieldClassificationModel  # noqa: F401
+from .banglashield import BanglaShieldComplianceEvaluator  # noqa: F401
+from .banglashield import BanglaShieldDataset  # noqa: F401
+from .banglashield import BanglaShieldJudgeModel  # noqa: F401
+from .banglashield import BanglaShieldPromptTemplate  # noqa: F401
+from .banglashield import PUBLIC_DATASET_ID  # noqa: F401
+from .banglashield import REASONING_END_MARKER  # noqa: F401
+from .banglashield import build_report as build_banglashield_report  # noqa: F401
 from .bbeh import *  # noqa: F401, F403
 from .bbh import *  # noqa: F401, F403
 from .beyondaime import *  # noqa: F401, F403
