@@ -53,6 +53,7 @@ from .turbomind_with_tf_above_v4_33 import \
 from .unigpt_api import UniGPT  # noqa: F401
 from .vllm import VLLM  # noqa: F401
 from .vllm_with_tf_above_v4_33 import VLLMwithChatTemplate  # noqa: F401
+from .when_to_stop_asking import WhenToStopAskingOpenAI  # noqa: F401
 from .xunfei_api import XunFei, XunFeiSpark  # noqa: F401
 from .yayi_api import Yayi  # noqa: F401
 from .yi_api import YiAPI  # noqa: F401
