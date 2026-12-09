@@ -1291,6 +1291,12 @@
     paper: https://arxiv.org/abs/2412.06559
     configpath: opencompass/configs/datasets/ProcessBench/processbench_gen.py
     configpath_llmjudge: ''
+- leanprm_bench:
+    name: LeanPRM-Bench
+    category: Math
+    paper: https://huggingface.co/datasets/pavelslab-nyu/LeanPRM
+    configpath: opencompass/configs/datasets/leanprm/leanprm_gen.py
+    configpath_llmjudge: ''
 - scireasoner:
     name: SciReasoner
     category: Science
