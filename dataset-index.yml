@@ -376,6 +376,12 @@
     paper: https://matharena.ai/
     configpath: opencompass/configs/datasets/aime2024/aime2024_gen.py
     configpath_llmjudge: opencompass/configs/datasets/aime2024/aime2024_llmjudge_gen.py
+- companioneval:
+    name: CompanionSafe CompanionEval
+    category: Safety
+    paper: https://github.com/AI45Lab/CompanionSafe
+    configpath: opencompass/configs/datasets/companioneval/companioneval_llmjudge_gen.py
+    configpath_llmjudge: opencompass/configs/datasets/companioneval/companioneval_llmjudge_gen.py
 - anli:
     name: Adversarial NLI
     category: Reasoning

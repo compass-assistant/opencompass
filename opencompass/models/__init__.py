@@ -11,6 +11,12 @@ from .bytedance_api import ByteDance  # noqa: F401
 from .claude_allesapin import ClaudeAllesAPIN  # noqa: F401
 from .claude_api import Claude  # noqa: F401
 from .claude_sdk_api import ClaudeSDK  # noqa: F401
+from .companioneval_api import (  # noqa: F401
+    CompanionEvalClaudeSDK,
+    CompanionEvalModelFailure,
+    CompanionEvalOpenAISDK,
+    CompanionEvalPromptList,
+)
 from .deepseek_api import DeepseekAPI  # noqa: F401
 from .doubao_api import Doubao  # noqa: F401
 from .gemini_api import Gemini  # noqa: F401
