@@ -137,6 +137,8 @@ def do_setup():
         python_requires='>=3.9.0',
         install_requires=parse_requirements('requirements/runtime.txt'),
         extras_require={
+            'auto-nesy-bench':
+            parse_requirements('requirements/auto_nesy_bench.txt'),
             'lmdeploy':
             parse_requirements('requirements/lmdeploy.txt') +
             parse_requirements('requirements/runtime.txt'),
@@ -158,6 +160,7 @@ def do_setup():
         package_data={
             'opencompass.datasets.leval': ['*.jsonl'],
             'opencompass.datasets.medbench': ['*.jsonl'],
+            'opencompass.auto_nesy_bench_core': ['LICENSE'],
         },
         packages=find_packages(),
         keywords=[

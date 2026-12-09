@@ -1,3 +1,6 @@
 recursive-include opencompass/configs *.py *.yml *.json *.txt *.md
 recursive-include opencompass/openicl/icl_evaluator/hf_metrics *.py
 recursive-include opencompass/datasets *.py *.yml *.json *.txt *.md *.yaml
+include opencompass/auto_nesy_bench_core/LICENSE
+recursive-include opencompass/auto_nesy_bench_core/prompts *.txt
+include requirements/auto_nesy_bench.txt

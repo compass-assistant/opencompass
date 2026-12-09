@@ -125,6 +125,8 @@ turbomind/
 *.gz.*
 *.png
 *.txt
+!opencompass/auto_nesy_bench_core/prompts/*.txt
+!requirements/auto_nesy_bench.txt
 *.jpg
 *.json
 *.jsonl
