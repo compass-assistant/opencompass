@@ -725,6 +725,12 @@ DATASETS_MAPPING = {
         "hf_id": "",
         "local": "./data/SciReasoner1.5/test-1.5",
     },
+    "opencompass/TutorCaseBench": {
+        "ms_id": None,
+        "hf_id": None,
+        "local":
+        "./data/TutorCaseBench-6b9ac34262c70e3606242ab5c974b34e54b3b932",
+    },
 }
 
 DATASETS_URL = {
@@ -1224,5 +1230,11 @@ DATASETS_URL = {
     "/weddoo_bench": {
         "url": "http://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/weddoo_bench.zip",
         "md5": "31885c7e63748429a12d6c585cff3ca4",
-    }
+    },
+    "/TutorCaseBench-6b9ac34262c70e3606242ab5c974b34e54b3b932": {
+        "url":
+        "https://github.com/kixlab/TutorCaseBench/archive/"
+        "6b9ac34262c70e3606242ab5c974b34e54b3b932.tar.gz",
+        "md5": None,
+    },
 }

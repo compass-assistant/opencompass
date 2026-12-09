@@ -70,6 +70,12 @@
     paper: https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1
     configpath: opencompass/configs/datasets/aa_omniscience/aa_omniscience_v1_1_llmjudge_rawprompt.py
     configpath_llmjudge: opencompass/configs/datasets/aa_omniscience/aa_omniscience_v1_1_llmjudge_rawprompt.py
+- tutorcasebench:
+    name: TutorCaseBench
+    category: Education / Tutoring
+    paper: https://github.com/kixlab/TutorCaseBench
+    configpath: opencompass/configs/datasets/tutorcasebench/tutorcasebench_gen.py
+    configpath_llmjudge: opencompass/configs/datasets/tutorcasebench/tutorcasebench_gen.py
 - bigcodebench:
     name: BigCodeBench
     category: Code
