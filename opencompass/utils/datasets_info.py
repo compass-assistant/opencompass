@@ -1,4 +1,9 @@
 DATASETS_MAPPING = {
+    "opencompass/arcticqa-v1": {
+        "ms_id": None,
+        "hf_id": None,
+        "local": "./data/arcticqa-v1",
+    },
     "opencompass/LogiQA": {
         "ms_id": None,
         "hf_id": None,
