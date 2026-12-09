@@ -40,6 +40,12 @@
     paper: https://arxiv.org/pdf/2304.06364
     configpath: opencompass/configs/datasets/agieval/agieval_gen.py
     configpath_llmjudge: ''
+- decisionpivot:
+    name: DecisionPivot
+    category: Reasoning
+    paper: https://huggingface.co/datasets/startlux-models/DecisionPivot
+    configpath: opencompass/configs/datasets/DecisionPivot/decisionpivot_gen.py
+    configpath_llmjudge: ''
 - babilong:
     name: BABILong
     category: Long Context
