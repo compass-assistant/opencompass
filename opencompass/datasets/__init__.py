@@ -153,6 +153,10 @@ from .multipl_e import *  # noqa: F401, F403
 from .multirc import *  # noqa: F401, F403
 from .musr import *  # noqa: F401, F403
 from .narrativeqa import *  # noqa: F401, F403
+from .nonlinear_narrative import (DATASET_ID, NonlinearNarrativeDataset,
+                                  NonlinearNarrativeEvaluator,
+                                  NonlinearNarrativeInferencer,
+                                  NonlinearNarrativeOpenAISDK)  # noqa: F401
 from .natural_question import *  # noqa: F401, F403
 from .natural_question_cn import *  # noqa: F401, F403
 from .nejmaibench import *  # noqa: F401, F403
