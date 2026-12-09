@@ -12,6 +12,7 @@ from .claude_allesapin import ClaudeAllesAPIN  # noqa: F401
 from .claude_api import Claude  # noqa: F401
 from .claude_sdk_api import ClaudeSDK  # noqa: F401
 from .deepseek_api import DeepseekAPI  # noqa: F401
+from .describeevent_api import DescribeEventOpenAISDK  # noqa: F401
 from .doubao_api import Doubao  # noqa: F401
 from .gemini_api import Gemini  # noqa: F401
 from .gemini_sdk_api import GeminiSDK  # noqa: F401
