@@ -661,6 +661,12 @@
     paper: https://www.nature.com/articles/s41586-025-09962-4
     configpath: opencompass/configs/datasets/HLE/hle_diamond_llmjudge_rawprompt.py
     configpath_llmjudge: opencompass/configs/datasets/HLE/hle_diamond_llmjudge_rawprompt.py
+- inferpriv:
+    name: InferPriv
+    category: Safety / Privacy
+    paper: https://arxiv.org/abs/2610.34640
+    configpath: opencompass/configs/datasets/inferpriv/inferpriv_gen.py
+    configpath_llmjudge: opencompass/configs/datasets/inferpriv/inferpriv_gen.py
 - hellaswag:
     name: HellaSwag
     category: Reasoning
