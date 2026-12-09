@@ -1,0 +1,8 @@
+# Formula-level auto-nesy-bench verifier and model-counting dependencies.
+# These are the SAT/model-counting/constraint packages from the pinned
+# upstream requirements.txt; the upstream training stack is not required.
+python-sat>=1.9.dev2
+pyapproxmc==4.1.24
+cpmpy>=1.0.0
+pindakaas~=0.5
+sympy==1.13.3
