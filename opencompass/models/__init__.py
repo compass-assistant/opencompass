@@ -45,6 +45,7 @@ from .qwen_api import Qwen  # noqa: F401
 from .rendu_api import Rendu  # noqa: F401
 from .sensetime_api import SenseTime  # noqa: F401
 from .stepfun_api import StepFun  # noqa: F401
+from .swe_deception import SWEDeceptionOpenAISDK  # noqa: F401
 from .telechat_api import TeleChat  # noqa: F401
 from .telechat_api import TeleChatStream  # noqa: F401
 from .turbomind import TurboMindModel  # noqa: F401
