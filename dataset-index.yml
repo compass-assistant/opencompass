@@ -4,6 +4,12 @@
     paper: https://arxiv.org/pdf/2311.07911
     configpath: opencompass/configs/datasets/IFEval/IFEval_gen.py
     configpath_llmjudge: ''
+- copygen:
+    name: CopyGen
+    category: Long Context
+    paper: https://arxiv.org/pdf/2610.28393
+    configpath: opencompass/configs/datasets/copygen/copygen_gen.py
+    configpath_llmjudge: ''
 - inverse_ifeval:
     name: Inverse IFEval
     category: Instruction Following
