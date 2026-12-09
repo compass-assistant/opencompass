@@ -279,6 +279,11 @@ DATASETS_MAPPING = {
         "hf_id": "opencompass/gsm8k",
         "local": "./data/gsm8k/",
     },
+    "opencompass/leanprm-bench-test": {
+        "ms_id": None,
+        "hf_id": "pavelslab-nyu/LeanPRM",
+        "local": "./data/leanprm-bench-test/",
+    },
     "opencompass/gsm_hard": {
         "ms_id": None,
         "hf_id": "reasoning-machines/gsm-hard",
