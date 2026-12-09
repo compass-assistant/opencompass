@@ -679,6 +679,12 @@
     paper: ''
     configpath: opencompass/configs/datasets/humaneval_cn/humaneval_cn_gen.py
     configpath_llmjudge: ''
+- minteval_v0:
+    name: MintEval v0
+    category: Code
+    paper: https://github.com/spearmintai/minteval
+    configpath: opencompass/configs/datasets/minteval/minteval_v0_gen_80a10a.py
+    configpath_llmjudge: ''
 - humaneval_multi:
     name: Multi-HumanEval
     category: Code
